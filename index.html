@@ -25,6 +25,7 @@
     f.src = BOARD + '?k=' + encodeURIComponent(k);
     f.title = '生活看板';
     f.allow = 'clipboard-write';
+    f.setAttribute('credentialless', '');
     document.body.appendChild(f);
   })();
 </script>
